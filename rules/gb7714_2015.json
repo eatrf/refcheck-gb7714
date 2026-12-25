@@ -1,0 +1,17 @@
+{
+  "name": "GB/T 7714-2015 国家标准",
+  "standard": "2015",
+  "require_doi_for_electronic": false,
+  "require_pages_for_journal": true,
+  "require_volume_or_issue_for_journal": true,
+  "require_city_for_monograph": true,
+  "require_terminal_period": true,
+  "enforce_english_author_case": true,
+  "enforce_punctuation_width": true,
+  "allow_fullwidth_punctuation_in_2025": false,
+  "max_authors_before_et_al": 3,
+  "require_et_al_language_match": true,
+  "require_double_slash_for_conference": true,
+  "forbid_initials_dot": true,
+  "check_page_range_dash": true
+}

@@ -1,0 +1,7 @@
+[1] EINSTEIN A. Zur Elektrodynamik bewegter Körper[J]. Annalen der Physik, 1905, 322(10): 891–921.
+[2] LECUN Y, BENGIO Y, HINTON G. Deep learning[J]. Nature, 2015, 521(7553): 436-444. DOI: 10.1038/nature14539.
+【3】张伟，李强，王敏, et al. 基于多模态反馈的手部功能性电刺激康复系统研究[J]. 仪器仪表学报, 2025, 46(3)：112-120
+[4] Vaswani A., Shazeer N., Parmar N., Uszkoreit J., Jones L. Attention is all you need[C]. Advances in Neural Information Processing Systems, 2017: 5998-6008.
+[5] Delp S L, Anderson F C, Arnold A S, 等. OpenSim: open-source software to create and analyze dynamic simulations of movement[J]. IEEE Transactions on Biomedical Engineering, 2007, 54(11)
+[6] 国家标准化管理委员会. 信息与文献 参考文献著录规则: GB/T 7714-2025[S]. 北京: 中国标准出版社, 2025.
+[7] Smith J, Doe A. Quantum-accelerated neural rehabilitation controller[PP]. arXiv, 2026.
